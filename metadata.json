@@ -1,0 +1,5 @@
+{
+  "name": "Risk Visualizer",
+  "description": "An interactive web application to visualize the principles of Continuous Threat Exposure Management (CTEM) and the PILAR risk management methodology. It demonstrates how asset dependencies influence security requirements and impact analysis.",
+  "requestFramePermissions": []
+}
